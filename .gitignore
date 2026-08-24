@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.cache/
+output/
+settings.json
+*.pt
+
+
+.cache
+.references
+.output
+..claude

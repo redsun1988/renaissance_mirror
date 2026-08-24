@@ -1,0 +1,6 @@
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy<2  # ultralytics/torch wheels in this environment are built against numpy 1.x ABI
+scipy>=1.11.0
+torch>=2.2.0
+textual>=0.60.0

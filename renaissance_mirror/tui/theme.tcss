@@ -1,0 +1,113 @@
+/* Renaissance palette: warm gold, deep maroon, aged cream. */
+
+Screen {
+    background: #1a0f0a;
+    color: #f0e4d0;
+}
+
+#title {
+    color: #d4af37;
+    text-style: bold;
+    content-align: center middle;
+    padding: 1 0;
+}
+
+#subtitle {
+    color: #c9a876;
+    content-align: center middle;
+    padding-bottom: 1;
+}
+
+OptionList {
+    background: #2a1810;
+    border: heavy #8b3a3a;
+    color: #f0e4d0;
+    margin: 1 4;
+}
+
+OptionList:focus {
+    border: heavy #d4af37;
+}
+
+OptionList > .option-list--option-highlighted {
+    background: #8b3a3a;
+    color: #f0e4d0;
+    text-style: bold;
+}
+
+Button {
+    background: #8b3a3a;
+    color: #f0e4d0;
+    border: none;
+    margin: 1 2;
+}
+
+Button:hover {
+    background: #a84a4a;
+}
+
+Button:focus {
+    text-style: bold underline;
+}
+
+Button.-primary {
+    background: #d4af37;
+    color: #1a0f0a;
+}
+
+Button.-primary:hover {
+    background: #e4c04a;
+}
+
+Input {
+    background: #2a1810;
+    color: #f0e4d0;
+    border: heavy #8b3a3a;
+    margin: 0 2;
+}
+
+Input:focus {
+    border: heavy #d4af37;
+}
+
+Switch {
+    background: #2a1810;
+}
+
+Switch.-on {
+    background: #8b3a3a;
+}
+
+Label {
+    color: #f0e4d0;
+    padding: 1 2 0 2;
+}
+
+.field-row {
+    height: auto;
+    padding: 0 2;
+}
+
+ProgressBar > .bar--bar {
+    color: #d4af37;
+}
+
+ProgressBar > .bar--complete {
+    color: #d4af37;
+}
+
+Log {
+    background: #2a1810;
+    border: heavy #8b3a3a;
+    margin: 1 4;
+}
+
+Footer {
+    background: #2a1810;
+    color: #c9a876;
+}
+
+Header {
+    background: #8b3a3a;
+    color: #f0e4d0;
+}

@@ -1,0 +1,3 @@
+# Optional: enables gender / facial-expression / face-similarity matching.
+# Without this installed, the app runs pose-only (and pose+color) matching automatically.
+deepface>=0.0.93
